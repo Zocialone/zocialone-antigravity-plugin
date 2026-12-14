@@ -8,7 +8,7 @@ ZocialOne is an AI marketing platform for social media. This plugin connects Ant
 
 Platforms: Instagram, Facebook, LinkedIn, YouTube, Pinterest, Threads and Google Business Profile.
 
-Languages: English, Hindi and Hinglish, and regional Indian languages such as Telugu, Tamil, Marathi, Bengali, Kannada and Gujarati.
+Languages: English, Hindi, Hinglish and Indian regional languages.
 
 ## What is in the plugin
 
@@ -41,7 +41,7 @@ Some ZocialOne features stay inside Zoe, ZocialOne's own assistant, and are not 
 
 You need a ZocialOne account with your social accounts linked. New to ZocialOne? Start at https://www.zocialone.ai.
 
-1. Install the plugin. In Antigravity, open **Customizations**, then **Marketplace**, search for `ZocialOne` and add it. From a copy of this repository, run `agy plugin install ./zocialone-antigravity-plugin`.
+1. Install the plugin from this repository: `agy plugin install https://github.com/Zocialone/zocialone-antigravity-plugin`. Once ZocialOne is listed in the Antigravity Marketplace, you will also be able to add it from **Customizations**, then **Marketplace**.
 2. Get your API key. Sign in at https://app.zocialone.ai/zoe, open **Ask Zoe**, then **API Keys**, and generate a key.
 3. Paste the key when Antigravity asks. The plugin stays off until its key is set. In the Antigravity App, open **Customizations**, then **Installed**, then **ZocialOne**, turn it on and paste the key. In the Antigravity CLI, run `agy plugin enable zocialone` or open `/plugin`.
 4. Try it: "Which of my accounts are connected?", then one of the starter prompts.

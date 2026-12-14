@@ -18,19 +18,23 @@ Setup takes four steps and about three minutes:
 
 ## Step 1: Install the plugin
 
-**From the Marketplace (Antigravity App).** Open **Customizations** in the sidebar. On the **Marketplace** tab, search for `ZocialOne` and click **+** to add it.
-
-**From the Antigravity CLI.**
+**From this repository (works today).**
 
 ```
-agy plugin install zocialone@antigravity-plugins-partners
+agy plugin install https://github.com/Zocialone/zocialone-antigravity-plugin
 ```
 
-**From a copy of this repository.**
+Or from a local copy:
 
 ```
 git clone https://github.com/Zocialone/zocialone-antigravity-plugin
 agy plugin install ./zocialone-antigravity-plugin
+```
+
+**From the Antigravity Marketplace (once ZocialOne is listed).** In the Antigravity App, open **Customizations**, then the **Marketplace** tab, search for `ZocialOne` and click **+**. In the CLI:
+
+```
+agy plugin install zocialone@antigravity-plugins-partners
 ```
 
 The plugin installs turned off. This is expected: it needs your API key before its MCP server can start.

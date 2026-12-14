@@ -35,7 +35,7 @@ The server has 164 tools. The live list is at https://www.zocialone.ai/mcp/tools
 | Keep the brand kit | 9 | Brand colours, voice, website pages, competitors |
 | Track links and QR codes | 8 | Short links and QR codes that count every click |
 
-Some ZocialOne features stay inside Zoe, ZocialOne's own assistant, and are not in this server: open research, trends, Google Ads, and Amazon and Flipkart seller data. Use them in Zoe at https://app.zocialone.ai/zoe.
+Some ZocialOne features stay inside Zoe, ZocialOne's own assistant, and are not in this server: Meta and Google Ads, Zoe Commerce (Amazon and Flipkart), open research and trends. Use them in Zoe at https://app.zocialone.ai/zoe.
 
 ## Setup
 

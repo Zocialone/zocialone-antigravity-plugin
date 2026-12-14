@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "zocialone": {
+      "serverUrl": "https://mcp.zocialone.ai/mcp",
+      "headers": {
+        "Authorization": "Bearer ${ZOCIALONE_API_KEY}",
+        "X-ZocialOne-Client": "antigravity-plugin"
+      },
+      "variables": [
+        {
+          "name": "ZOCIALONE_API_KEY",
+          "title": "ZocialOne API key",
+          "description": "Your own ZocialOne API key. In ZocialOne, open Ask Zoe, then API Keys, and generate a key. It works as your workspace, so keep it private; you can revoke it there at any time.",
+          "link": "https://app.zocialone.ai/zoe"
+        }
+      ]
+    }
+  }
+}

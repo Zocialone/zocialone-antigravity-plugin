@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "zocialone",
+  "displayName": "ZocialOne",
+  "version": "1.0.0",
+  "description": "Run your social media from chat: publish to 7 platforms, read analytics, answer comments and reviews, and run WhatsApp, each action after your yes.",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "ZocialOne",
+    "url": "https://www.zocialone.ai"
+  },
+  "homepage": "https://www.zocialone.ai/mcp/",
+  "repository": "https://github.com/Zocialone/zocialone-antigravity-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "zocialone",
+    "social-media",
+    "marketing",
+    "mcp",
+    "instagram",
+    "linkedin",
+    "whatsapp",
+    "analytics"
+  ],
+  "suggestedPrompts": [
+    "Which Instagram post did best last week?",
+    "Show me unanswered comments from the last 48 hours",
+    "Draft a LinkedIn campaign for our hiring drive"
+  ]
+}

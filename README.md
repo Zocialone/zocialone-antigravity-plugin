@@ -4,7 +4,7 @@
 
 # ZocialOne for Antigravity
 
-ZocialOne is an AI marketing platform for social media. This plugin connects Antigravity to ZocialOne's hosted MCP server, so your agent can publish to 7 platforms, read analytics, answer comments and reviews, run WhatsApp, and plan LinkedIn and ChatGPT ads, all from a chat. Anything that posts, replies, sends or spends waits for your yes.
+ZocialOne is an AI marketing platform with four products: **Zoe Social** (posts, analytics and replies across 7 social platforms), **Zoe WhatsApp** (templates, campaigns and customer chats), **Zoe Ads** (Meta, Google, LinkedIn, X and ChatGPT ads) and **Zoe Commerce** (Amazon and Flipkart listings, prices and orders). This plugin connects Antigravity to ZocialOne's hosted MCP server, so your agent can publish to 7 platforms, read analytics, answer comments and reviews, run WhatsApp campaigns, and plan LinkedIn and ChatGPT ads, all from a chat. Anything that posts, replies, sends or spends waits for your yes.
 
 Platforms: Instagram, Facebook, LinkedIn, YouTube, Pinterest, Threads and Google Business Profile.
 

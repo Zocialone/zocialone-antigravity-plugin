@@ -3,7 +3,7 @@
   "name": "zocialone",
   "displayName": "ZocialOne",
   "version": "1.0.0",
-  "description": "Run your social media from chat: publish to 7 platforms, read analytics, answer comments and reviews, and run WhatsApp, each action after your yes.",
+  "description": "Run your marketing from chat: social posts on 7 platforms, analytics, comment and review replies, WhatsApp campaigns and ads, each action after your yes.",
   "logo": "assets/logo.png",
   "author": {
     "name": "ZocialOne",
@@ -20,6 +20,7 @@
     "instagram",
     "linkedin",
     "whatsapp",
+    "ads",
     "analytics"
   ],
   "suggestedPrompts": [
